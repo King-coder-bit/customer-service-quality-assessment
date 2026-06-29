@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Results (可选：如果想版本控制结果，删除这些行)
+evaluation_results.json
+EVALUATION_REPORT.md
+
+# OS
+.DS_Store
+Thumbs.db
