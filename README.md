@@ -75,7 +75,7 @@ pip install langchain langchain-openai pandas python-dotenv
 OPENAI_API_KEY=your_openai_key
 
 # Deepseek API（推荐）
-DEEPSEEK_API_KEY=sk-6914f524a3ed43f188acd18801a86d56
+DEEPSEEK_API_KEY=your_deepseek_api_key
 DEEPSEEK_BASE_URL=https://api.deepseek.com
 ```
 

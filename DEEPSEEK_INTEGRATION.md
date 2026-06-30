@@ -63,11 +63,11 @@ evaluator = QualityEvaluator(
 
 ```env
 # Deepseek
-DEEPSEEK_API_KEY=sk-6914f524a3ed43f188acd18801a86d56
+DEEPSEEK_API_KEY=your_deepseek_api_key
 DEEPSEEK_BASE_URL=https://api.deepseek.com
 
 # OpenAI（备选）
-OPENAI_API_KEY=sk-Mwh55NmPDPedilggJbiI1pusk50V97y7VGWR2vJZWqmk7sU4
+OPENAI_API_KEY=your_openai_api_key
 ```
 
 ## 📊 最终报告要点
